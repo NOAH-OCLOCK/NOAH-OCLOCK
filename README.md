@@ -4,5 +4,4 @@
 ![](https://i.postimg.cc/Ls6p2sx3/Untitled2851-20261208191502.png)
 ![](https://i.postimg.cc/8z07N5fb/Untitled2846-20261206093655.png)
 
-![](https://i.postimg.cc/MT9JnJrg/Screenshot-20261206-093948-Chrome.jpg)
-![](https://i.postimg.cc/PxSnCnF9/Screenshot-20261208-190358-Chrome-(2).jpg)
+![](https://i.postimg.cc/59zZcvfG/Untitled2852-20261208191802.png)
